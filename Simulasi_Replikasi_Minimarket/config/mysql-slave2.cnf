@@ -1,0 +1,4 @@
+[mysqld]
+server-id = 3
+relay-log = replica-bin
+binlog-do-db = minimarket_db
